@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis Chatbot</string>
+    <string name="title_activity_main">Jarvis Chatbot</string>
+    <string name="package_name">com.jarvis.jarvischatbot</string>
+    <string name="custom_url_scheme">com.jarvis.jarvischatbot</string>
+</resources>
